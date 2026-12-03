@@ -1,6 +1,6 @@
-# CLAW CATCH · 网页抓娃娃机
+# 小智娃娃机 · XIAOZHI CATCH
 
-一台纯前端（HTML + CSS + 原生 JS，单文件、零依赖）的可玩抓娃娃机。
+小智娃娃机 —— 一台纯前端（HTML + CSS + 原生 JS，单文件、零依赖）的可玩抓娃娃机。
 
 **在线玩：** https://zzykmax1314-create.github.io/claw-catch/
 
